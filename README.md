@@ -1,45 +1,21 @@
-<h1 align="center" style="font-family: 'Segoe UI', sans-serif; font-size: 3.5em; color: #222;">
-  <span style="color: #FF4500;">Haruto</span><span style="color: #00C853;">Naiz</span>
-</h1>
+### Tushar Malali
 
-![212284158-e840e285-664b-44d7-b79b-e264b5e54825](https://github.com/user-attachments/assets/8a1860e8-4e2b-496f-b2d2-57447ee541f1)
+Software engineer on the founding team at **Neural Forge Technologies** (Bengaluru), building
+**[MemX](https://play.google.com/store/apps/details?id=com.nft.memx)**, an AI memory app, and
+**[Agent Ethan](https://memx.app/agent-ethan/about/)**, an on-device agent that carries out multi-step phone tasks.
 
-<h3 align="center" style="font-weight: normal; color: #444; max-width: 900px; margin: auto;">
-  Hey there — I'm <strong>Tushar</strong>. I’m a Computer Science undergrad with a drive to engineer scalable systems, build intelligent software, and explore the intersection of AI, distributed systems, and low-level computing. I enjoy creating things from scratch — whether it’s a streaming graph summarizer, a RAG-based quiz engine, or an OS-level utility. I work at the boundary between theory and implementation.
-</h3>
+There I work on the agent's execution harness, multi-stage LLM pipelines, subscriptions and payments, and telemetry,
+and I cut our Gemini API spend by 70%. Before that, as an intern at **Hyperface**, I worked on the lending core
+(billing, EMI, days-past-due; ingestion at 35K+ transactions a day) and built Hermes, an on-prem assistant on local
+LLMs so financial data never left the network.
 
-<br/>
+**Public work**
 
+- **[reconcile](https://github.com/harutoNaiz/reconcile)**: matches bank credits and Razorpay/Stripe webhooks to
+  invoices on a double-entry ledger. Rules refuse when ambiguous, an LLM agent only proposes, a person approves.
+  Evaluated against no-LLM baselines, with a chaos table for webhook delivery and an MCP server without an approve tool.
+- **[graph-stream-summarization](https://github.com/harutoNaiz/Distributed-Graph-Stream-Summarization-using-Pattern-and-Rank-Based-Sketch-on-Apache-Spark)**:
+  graph-stream sketch on Spark and Kafka, 92% less memory, 10M+ edges, sub-50 ms reachability queries.
 
-<h3 align="left">🛠️ Languages & Tools</h3>
-<p align="left">
-  <!-- Core Languages -->
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="40" height="40"/>
-
-  <!-- Web & Frameworks -->
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="React" width="40" height="40"/>
-  <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="Vue.js" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="Express.js" width="40" height="40"/>
-
-  <!-- Infrastructure -->
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="Docker" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original-wordmark.svg" alt="Git" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/firebase/firebase-plain-wordmark.svg" alt="Firebase" width="40" height="40"/>
-
-  <!-- Databases -->
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="MongoDB" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="MySQL" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="PostgreSQL" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="Redis" width="40" height="40"/>
-
-  <!-- ML/AI -->
-  <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="PyTorch" width="40" height="40"/>
-  <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="TensorFlow" width="40" height="40"/>
-  <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="MATLAB" width="40" height="40"/>
-</p>
+**Work with:** Python, Java/Spring Boot, TypeScript, Postgres · LLM APIs, tool calling, evals · payments
+(Play Billing, Razorpay) · Docker, CI
