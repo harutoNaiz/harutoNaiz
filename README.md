@@ -14,6 +14,12 @@ LLMs so financial data never left the network.
 - **[reconcile](https://github.com/harutoNaiz/reconcile)**: matches bank credits and Razorpay/Stripe webhooks to
   invoices on a double-entry ledger. Rules refuse when ambiguous, an LLM agent only proposes, a person approves.
   Evaluated against no-LLM baselines, with a chaos table for webhook delivery and an MCP server without an approve tool.
+- **[tool-shortlist](https://github.com/harutoNaiz/tool-shortlist)**: which of Stripe's 612 API operations should an
+  agent see? Cheap CPU-only shortlists measured on 329 user-language requests, then rechecked on 88 real Stack Overflow
+  questions: the setup that gets 88% top-10 recall on its own requests gets 61% and 53% on two random draws of them.
+- **[intent-router](https://github.com/harutoNaiz/intent-router)**: a TF-IDF classifier answers the requests it is sure
+  about and sends the rest to an LLM. The cost/accuracy curve on CLINC150 (cheap tier 84.9%, 1.7 ms p95, no API
+  cost); the LLM tier is built, its run is still to come.
 - **[graph-stream-summarization](https://github.com/harutoNaiz/Distributed-Graph-Stream-Summarization-using-Pattern-and-Rank-Based-Sketch-on-Apache-Spark)**:
   graph-stream sketch on Spark and Kafka, 92% less memory, 10M+ edges, sub-50 ms reachability queries.
 
